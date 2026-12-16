@@ -3,16 +3,16 @@
   "content_id": "dsa-six-patterns",
   "content_version": "1.0.0",
   "course_commit": "9ffbbd0d905c1f84886d9190764e0ebee9c31695",
-  "generated_at": "2026-12-16T07:48:05Z",
+  "generated_at": "2026-12-16T07:49:30Z",
   "installation_id": "26a299a5-3fa0-474e-8091-ee4b1f89d058",
   "integrity_flags": [],
-  "log_head_hash": "c2786aa80369655c6d6b8006704793edee5066216fe23be9dacc9ad2b259f2ca",
-  "log_head_seq": 32,
-  "previous_commit": "d3b0bd392ab0934aa634e0e3214ca1ded28ac5f0",
-  "previous_snapshot_hash": "5c737b2635a1a4b4dbc15d4c6a589064c26288d37550a571f9533525e60e0876",
+  "log_head_hash": "335b77f408f3ea64317942085df44dcb3bae7cc31afde3aac98cae7fcac292c9",
+  "log_head_seq": 33,
+  "previous_commit": "13d06001ca1be604ad037237ce052cbdfeed3b0e",
+  "previous_snapshot_hash": "ba6841a8081723ba1c25f636a3bca48e80d220543c8bca1250c958e397f40e96",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "fb8f860c-22bd-45c9-a5fb-279e7da445d8",
+  "snapshot_id": "9e6dba1a-6c2c-4769-b60b-c28652cce5d0",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -166,9 +166,12 @@
           },
           {
             "activity_id": "m2-fill-window",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 3,
+              "score": 3
+            },
+            "passed": true
           },
           {
             "activity_id": "m2-fix-palindrome",
@@ -234,7 +237,7 @@
             "passed": true
           }
         ],
-        "activities_passed": 5,
+        "activities_passed": 6,
         "activities_total": 12,
         "best_assessment": null,
         "module_id": "m2-pointers-window"
@@ -608,7 +611,7 @@
         "module_id": "m6-revision-lab"
       }
     ],
-    "xp_total": 114
+    "xp_total": 122
   },
   "work_files": [
     "work/m1-big-o-hashing/m1-contains-duplicate.py",
