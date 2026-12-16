@@ -3,16 +3,16 @@
   "content_id": "dsa-six-patterns",
   "content_version": "1.0.0",
   "course_commit": "9ffbbd0d905c1f84886d9190764e0ebee9c31695",
-  "generated_at": "2026-12-16T10:41:55Z",
+  "generated_at": "2026-12-16T10:49:14Z",
   "installation_id": "26a299a5-3fa0-474e-8091-ee4b1f89d058",
   "integrity_flags": [],
-  "log_head_hash": "ae6a4c86346e147057cfba84ea2b97f19f68e4ef4b0492306ab80932f51414d0",
-  "log_head_seq": 91,
-  "previous_commit": "0f199789a7d92825b6bd67436520e9e3f9ef972a",
-  "previous_snapshot_hash": "4b1d51f056889e0b7341f9111bb3ec998f638ca9b81e4361960263534a925c30",
+  "log_head_hash": "2407c403d0a6ca60b1d2f24ec15e26e586dc2ff937d83a16ca5907f4396e4061",
+  "log_head_seq": 105,
+  "previous_commit": "e225e3937e9591fac73f92d2f3c21918c906b631",
+  "previous_snapshot_hash": "cd9b0216d1d59482575615cb4a2cfaa7d1579e71412fe2acff5e5f9cd36f2dae",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "7326d349-b95c-4625-b121-65ab0597bea9",
+  "snapshot_id": "ef8a71f1-c78e-4fa5-a5d2-a4f4f82c2f44",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -417,7 +417,7 @@
           },
           {
             "activity_id": "m4-log-steps",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -426,7 +426,7 @@
           },
           {
             "activity_id": "m4-needs-sorted",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -435,7 +435,7 @@
           },
           {
             "activity_id": "m4-order-binary-search",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -444,7 +444,7 @@
           },
           {
             "activity_id": "m4-predict-mids",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -463,7 +463,10 @@
         ],
         "activities_passed": 8,
         "activities_total": 11,
-        "best_assessment": null,
+        "best_assessment": {
+          "max": 7000,
+          "score": 7000
+        },
         "module_id": "m4-binary-search"
       },
       {
@@ -681,7 +684,7 @@
         "module_id": "m6-revision-lab"
       }
     ],
-    "xp_total": 298
+    "xp_total": 299
   },
   "work_files": [
     "work/m1-big-o-hashing/m1-contains-duplicate.py",
